@@ -1,0 +1,108 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kajgaon Fresh | Local Grocery</title>
+    
+    
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Ram Fresh Market 🛒</div>
+        <div class="search-bar">
+             <input type="text" id="search-input" placeholder="Search for products...">
+         </div>
+        <button class="cart-btn">Cart (0)</button>
+    </nav>
+
+    <header class="hero">
+        <h1>Fresh Groceries, Fast Delivery.</h1>
+        <p>Order online and get it delivered in minutes.</p>
+    </header>
+
+    <h2 class="section-title">Shop by Category</h2>
+    <section class="categories">
+        
+        <div class="category-box" onclick="filterCategory('deals')">
+            <img src="images/dealicon.png" alt="Deals">
+            <p>Deals</p>
+        </div>
+        <div class="category-box" onclick="filterCategory('dairy')">
+            <img src="images/dairyicon.png" alt="Dairy">
+            <p>Dairy</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('grains')">
+            <img src="images/grainsicon.png" alt="Grains">
+            <p>Grains</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('snacks')">
+            <img src="images/snacksicon.png" alt="Snacks">
+            <p>Snacks</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('drinks')">
+            <img src="images/drinksicon.png" alt="Drinks">
+            <p>Drinks</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('instant')">
+            <img src="images/instanticon.png" alt="Instant">
+            <p>Instant</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('bakery')">
+            <img src="images/bakeryicon.png" alt="Bakery">
+            <p>Bakery</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('cooking')">
+            <img src="images/cookingicon.png" alt="Cooking">
+            <p>Cooking</p>
+        </div>
+
+        <div class="category-box" onclick="filterCategory('hygiene')">
+            <img src="images/hygieneicon.png" alt="Hygiene">
+            <p>Hygiene</p>
+        </div>
+
+    </section>
+
+    <h2 class="section-title" id="store-title">Today's Deals</h2>
+    <section class="products-grid" id="product-container"></section>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart-btn">✖</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items-container">
+            </div>
+
+        <div class="cart-footer">
+            <div style="margin-bottom: 15px;">
+                <input type="text" id="customer-name" placeholder="Your Full Name" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                <textarea id="customer-address" placeholder="Delivery Address (House No, Area, Landmark)" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; height: 60px; font-family: inherit;"></textarea>
+            </div>
+
+            <div class="cart-total">
+                <span>Total Bill:</span>
+                <span id="cart-total-price">₹0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

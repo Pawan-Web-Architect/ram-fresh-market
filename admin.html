@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Kajgaon Fresh</title>
+    
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Kajgaon Fresh 🛒 | ADMIN PANEL</div>
+        <a href="index.html" style="text-decoration: none; color: var(--primary-green); font-weight: bold;">View Store</a>
+    </nav>
+
+    <div class="admin-container">
+        <h2>Add New Product</h2>
+        <form id="add-product-form" class="admin-form">
+            
+            <label>Product Category</label>
+            <select id="prod-category" class="admin-dropdown" required>
+                <option value="deals">Today's Deals</option>
+                <option value="dairy">Dairy</option>
+                <option value="grains">Grains</option>
+                <option value="snacks">Snacks</option>
+                <option value="drinks">Drinks</option>
+                <option value="instant">Instant</option>
+                <option value="bakery">Bakery</option>
+                <option value="cooking">Cooking</option>
+                <option value="hygiene">Hygiene</option>
+            </select>
+            <input type="text" id="prod-name" placeholder="e.g. Tata Salt - 1kg" required>
+
+            <label>Selling Price (₹)</label>
+            <input type="number" id="prod-price" placeholder="e.g. 20" required>
+
+            <label>MRP (₹)</label>
+            <input type="number" id="prod-mrp" placeholder="e.g. 25" required>
+
+            <label>Discount Badge Text</label>
+            <input type="text" id="prod-discount" placeholder="e.g. 20% OFF" required>
+
+            <label>Image File Name</label>
+            <input type="text" id="prod-image" placeholder="e.g. images/salt.jpg" required>
+
+            <button type="submit" class="admin-btn">Save Product to Database</button>
+        </form>
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
